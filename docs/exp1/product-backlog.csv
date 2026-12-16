@@ -1,0 +1,15 @@
+Story ID,User Story,Priority (MoSCoW),Story Points
+US01,"As a student, I want to register and sign in securely.",Must,5
+US02,"As a student, I want to view available library seats.",Must,3
+US03,"As a student, I want to search and filter available seats.",Should,3
+US04,"As a student, I want to reserve an available seat.",Must,5
+US05,"As a student, I want to check in to my reserved seat.",Must,3
+US06,"As a student, I want to see the remaining time on my seat hold.",Should,2
+US07,"As a system, I want to expire an unconfirmed seat hold after 15 minutes and release the seat.",Must,5
+US08,"As a student, I want to cancel my active reservation.",Should,2
+US09,"As a student, I want to search the library book catalogue.",Must,3
+US10,"As a student, I want to submit and view a book reservation request.",Must,5
+US11,"As a librarian, I want to manage seat records and mark seats unavailable.",Must,3
+US12,"As a librarian, I want to manage book records and monitor seat occupancy.",Should,5
+US13,"As an administrator, I want to manage user roles and access permissions.",Must,3
+US14,"As a student, I want to receive reservation confirmation, expiry and cancellation notifications.",Could,3
